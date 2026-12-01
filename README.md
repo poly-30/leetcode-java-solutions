@@ -414,6 +414,7 @@ Total Solved: 719
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/poly-30/leetcode-java-solutions/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/poly-30/leetcode-java-solutions/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/poly-30/leetcode-java-solutions/tree/master/0070-climbing-stairs) |
@@ -461,6 +462,7 @@ Total Solved: 719
 | [0003-longest-substring-without-repeating-characters](https://github.com/poly-30/leetcode-java-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/poly-30/leetcode-java-solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/poly-30/leetcode-java-solutions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/poly-30/leetcode-java-solutions/tree/master/0115-distinct-subsequences) |
@@ -536,6 +538,7 @@ Total Solved: 719
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/poly-30/leetcode-java-solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/poly-30/leetcode-java-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0856-score-of-parentheses) |
@@ -772,6 +775,7 @@ Total Solved: 719
 | ------- |
 | [0020-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/poly-30/leetcode-java-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/poly-30/leetcode-java-solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/poly-30/leetcode-java-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
