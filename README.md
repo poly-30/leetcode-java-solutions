@@ -187,6 +187,7 @@ Total Solved: 739
 | [2213-longest-substring-of-one-repeating-character](https://github.com/poly-30/leetcode-java-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/poly-30/leetcode-java-solutions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/poly-30/leetcode-java-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/poly-30/leetcode-java-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/poly-30/leetcode-java-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/poly-30/leetcode-java-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/poly-30/leetcode-java-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -253,6 +254,7 @@ Total Solved: 739
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/poly-30/leetcode-java-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/poly-30/leetcode-java-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/poly-30/leetcode-java-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/poly-30/leetcode-java-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/poly-30/leetcode-java-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/poly-30/leetcode-java-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/poly-30/leetcode-java-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -494,6 +496,7 @@ Total Solved: 739
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/poly-30/leetcode-java-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/poly-30/leetcode-java-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/poly-30/leetcode-java-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/poly-30/leetcode-java-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/poly-30/leetcode-java-solutions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [2409-count-days-spent-together](https://github.com/poly-30/leetcode-java-solutions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/poly-30/leetcode-java-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -865,4 +868,8 @@ Total Solved: 739
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/poly-30/leetcode-java-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/poly-30/leetcode-java-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
