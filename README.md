@@ -648,6 +648,7 @@ Total Solved: 806
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/poly-30/leetcode-java-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/poly-30/leetcode-java-solutions/tree/master/0287-find-the-duplicate-number) |
 | [1201-ugly-number-iii](https://github.com/poly-30/leetcode-java-solutions/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/poly-30/leetcode-java-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -940,4 +941,8 @@ Total Solved: 806
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/poly-30/leetcode-java-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/poly-30/leetcode-java-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
